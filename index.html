@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Fachri</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/revou.jpg">
+                    
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#profile">Profil Kami</a></li>
+                <li><a href="#message-us">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1 id="welcome-message">Selamat Datang di Website Resmi Kami!</h1>🪼
+        <p>Jelajahi visi, fasilitas unggulan, dan perjalanan inspiratif kami.</p>
+        <!-- <p>Ini adalah website latihan pertama</p> -->
+        
+        <div class="photo-banner">
+        <img src="img/alam.jpg" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+
+        <div class="facilitation">
+            <h2>Fasilitas Kami</h2>
+            <div class="facilitation-items">
+                <div class="item">
+                    <div class="circle">
+                    <img src="img/ahli.jpg">
+                    </div>
+                    <p>Tenaga Ahli Profesional</p>
+                </div>
+                <div class="item">
+                    <div class="circle">
+                        <img src="img/ruang.jpg">
+                    </div>
+                    <p>Ruang Kreatif & Diskusi</p>
+                </div>
+                <div class="item">
+                    <div class="circle">
+                        <img src="img/teknologi.jpg">
+                    </div>
+                    <p>Peralatan Teknologi Terbaru</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profile" class="profile-page">
+        <h2>Profil Kami</h2>
+        
+        <div class="section-content">
+            <h3>Tentang Perusahaan</h3>
+            <p>
+                Fachri Digital Solutions didirikan pada tahun 2024 sebagai respons terhadap kebutuhan pasar akan solusi web yang cepat, efisien, dan estetis. Kami menggabungkan keterampilan teknis dengan desain yang berpusat pada pengguna untuk memberikan hasil terbaik bagi setiap klien. Kami berkomitmen untuk menjadi mitra terpercaya Anda dalam mencapai kesuksesan digital.
+            </p>
+        </div>
+
+        <div class="section-content">
+            <h3>Visi & Misi</h3>
+            <p>
+            Visi: Menjadi penyedia layanan pengembangan web dan teknologi terdepan di Indonesia, yang dikenal karena kualitas, inovasi, dan etika kerja yang tinggi.
+            </p>
+            <p> Misi: <br>
+                1. Memberikan solusi teknologi yang efektif dan tepat sasaran sesuai kebutuhan klien. <br>
+                2. Menerapkan praktik pengembangan web terbaru untuk memastikan performa dan keamanan optimal. <br>
+                3. Menciptakan pengalaman kolaborasi yang transparan dan menyenangkan bagi setiap klien.
+            </p>
+        </div>
+
+        <div class="section-content">
+            <h3>Nilai-Nilai Kami</h3>
+            <ul>    
+                <li>Integritas</li>
+                <li>Inovasi</li>
+                <li>Fokus Pelanggan</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="message-us" class="message-us">
+        <h2>Hubungi Kami</h2>
+        <div class="form-container">
+            <form id="messageForm">
+                <div class="form-group">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggalLahir">Tanggal Lahir:</label>
+                    <input type="date" id="tanggalLahir" name="tanggalLahir" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Jenis Kelamin:</label>
+                    <input type="radio" id="pria" name="jenisKelamin" value="Laki-Laki" required>
+                    <label for="pria">Laki-Laki</label>
+                    <input type="radio" id="wanita" name="jenisKelamin" value="Perempuan">
+                    <label for="wanita">Perempuan</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan:</label>
+                    <textarea id="pesan" name="pesan" rows="4" required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="form-output">
+                <h4>Current Time:</h4>
+                <p id="current-time"></p>
+                
+                <h4>Output Pesan:</h4>
+                <p id="output-nama">Nama :</p>
+                <p id="output-tanggal">Tanggal Lahir :</p>
+                <p id="output-kelamin">Jenis Kelamin :</p>
+                <p id="output-pesan">Pesan :</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created By Pahriich</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
